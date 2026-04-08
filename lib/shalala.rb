@@ -1,7 +1,6 @@
 # frozen_string_literal: true
 
-require "rails"
-require "shalala/engine"
+require "shalala/app"
 
 module Shalala
 end

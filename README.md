@@ -30,8 +30,6 @@ bundle install
 
 ## Mounting
 
-The engine mounts itself at `/commit` via an initializer, so no manual route declaration is required.
-
 ## Usage examples
 
 Set the commit explicitly (recommended for CI/CD and production):

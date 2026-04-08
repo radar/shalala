@@ -30,6 +30,12 @@ bundle install
 
 ## Mounting
 
+Mount the app in your Routes file:
+
+```
+mount Shalala::App => "/commit"
+```
+
 ## Usage examples
 
 Set the commit explicitly (recommended for CI/CD and production):

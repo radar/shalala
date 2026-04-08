@@ -2,6 +2,10 @@
 
 module Shalala
   class App
+    def self.call(env)
+      new.call(env)
+    end
+
     def call(env)
       commit = resolved_commit
       branch = resolved_branch

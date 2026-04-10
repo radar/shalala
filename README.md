@@ -1,6 +1,6 @@
 # Shalala
 
-Shalala is a Rails engine that exposes the current git commit SHA and branch name at `/commit`.
+Shalala is a Rack app that exposes the current git commit SHA and branch name at `/commit`.
 
 ## What it does
 
@@ -8,7 +8,7 @@ When you request `GET /commit`:
 
 - If `GIT_COMMIT` is set, it returns that value.
 - If `GIT_BRANCH` is set, it returns that value for the branch.
-- If `GIT_COMMIT` is not set and the Rails environment is development, it runs `git rev-parse HEAD` and returns the current SHA.
+- If `GIT_COMMIT` is not set and the Rack environment is development, it runs `git rev-parse HEAD` and returns the current SHA.
 - If `GIT_BRANCH` is not set, it derives the branch from git (`git branch --show-current`, with `git rev-parse --abbrev-ref HEAD` as fallback).
 - If `GIT_COMMIT` is not set and the environment is not development, it returns `404 Not Found`.
 
